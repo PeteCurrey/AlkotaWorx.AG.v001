@@ -129,7 +129,7 @@ export default function HomePage() {
               <span className="block hero-title-line opacity-0">Crafting Mobile</span>
             </span>
             <span className="block overflow-hidden h-fit">
-              <span className="block hero-title-line opacity-0 text-brass italic font-light font-display">Living Volumes</span>
+              <span className="block hero-title-line opacity-0 text-brass font-bold font-display uppercase tracking-wider">Living Volumes</span>
             </span>
           </h1>
 
@@ -167,7 +167,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Large Quote Statement (5 cols) */}
           <div className="lg:col-span-6">
-            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-parchment leading-tight font-light italic pl-6 border-l border-brass/50">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-parchment leading-tight font-medium uppercase pl-6 border-l-4 border-brass">
               &ldquo;We do not build campervans. We engineer expedition-grade, architecturally designed land shelters built to withstand a lifetime of overlanding.&rdquo;
             </h2>
           </div>
@@ -337,7 +337,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="bg-pine/20 border border-sage/20 p-8 flex flex-col justify-between plywood-edge relative group hover:border-brass/30 transition-all duration-300">
               <span className="font-display text-[90px] text-[rgba(196,154,60,0.06)] absolute top-2 left-4 select-none pointer-events-none">“</span>
-              <p className="font-sans text-[14.5px] text-parchment font-light leading-relaxed italic mb-8 relative z-10">
+              <p className="font-sans text-[14.5px] text-parchment font-medium uppercase tracking-wider mb-8 relative z-10">
                 &ldquo;Our Land Nomad Mercedes Sprinter has completed 22,000 miles across the Highlands and Norway. The Victron system has not dropped below 40% even through freezing winters. Not a single rattle from the cabinets.&rdquo;
               </p>
               <div className="pt-4 border-t border-pine/50">
@@ -348,7 +348,7 @@ export default function HomePage() {
 
             <div className="bg-pine/20 border border-sage/20 p-8 flex flex-col justify-between plywood-edge relative group hover:border-brass/30 transition-all duration-300">
               <span className="font-display text-[90px] text-[rgba(196,154,60,0.06)] absolute top-2 left-4 select-none pointer-events-none">“</span>
-              <p className="font-sans text-[14.5px] text-parchment font-light leading-relaxed italic mb-8 relative z-10">
+              <p className="font-sans text-[14.5px] text-parchment font-medium uppercase tracking-wider mb-8 relative z-10">
                 &ldquo;The spatial volume engineering in our Peak Edition is phenomenal. The composite panel construction stands up to heavy offroad vibration, and our Starlink integration is completely flush with the roof skin.&rdquo;
               </p>
               <div className="pt-4 border-t border-pine/50">
@@ -359,7 +359,7 @@ export default function HomePage() {
 
             <div className="bg-pine/20 border border-sage/20 p-8 flex flex-col justify-between plywood-edge relative group hover:border-brass/30 transition-all duration-300">
               <span className="font-display text-[90px] text-[rgba(196,154,60,0.06)] absolute top-2 left-4 select-none pointer-events-none">“</span>
-              <p className="font-sans text-[14.5px] text-parchment font-light leading-relaxed italic mb-8 relative z-10">
+              <p className="font-sans text-[14.5px] text-parchment font-medium uppercase tracking-wider mb-8 relative z-10">
                 &ldquo;Alkota UK’s commercial power heritage is clear. The wiring runs look like aircraft avionics. They handled every aspect of the build with incredible restraint and precision. A masterclass in coachbuilding.&rdquo;
               </p>
               <div className="pt-4 border-t border-pine/50">

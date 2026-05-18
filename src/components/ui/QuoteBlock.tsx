@@ -14,11 +14,11 @@ export default function QuoteBlock({ quote, author, role }: QuoteBlockProps) {
         “
       </span>
       
-      <blockquote className="font-display text-2xl md:text-3xl lg:text-4xl text-parchment font-light italic leading-relaxed">
+      <blockquote className="font-display text-2xl md:text-3xl lg:text-4xl text-parchment font-medium uppercase leading-relaxed tracking-wider">
         {quote}
       </blockquote>
       
-      <cite className="not-italic block mt-6 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
+      <cite className="block mt-6 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
         <span className="font-sans text-sm text-chalk font-medium tracking-wide">
           {author}
         </span>

@@ -318,7 +318,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
           <span className="font-technical text-[10px] text-mist tracking-widest uppercase block mb-4">
             COMMISSION OVERVIEW
           </span>
-          <p className="font-display text-2xl md:text-3xl lg:text-4xl text-parchment font-light leading-relaxed italic">
+          <p className="font-display text-2xl md:text-3xl lg:text-4xl text-parchment font-medium uppercase tracking-wider leading-relaxed">
             &ldquo;{build.introduction}&rdquo;
           </p>
           <div className="mt-8 flex justify-center items-center gap-4">

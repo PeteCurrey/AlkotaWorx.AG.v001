@@ -187,7 +187,7 @@ export default async function ProgrammaticSEOPage({ params }: LandingProps) {
 
         {/* Copy Area (600+ words) */}
         <div className="font-sans text-[15px] sm:text-[16px] text-parchment font-light leading-relaxed flex flex-col gap-6">
-          <p className="font-display text-xl sm:text-2xl text-chalk italic font-light border-l border-brass/50 pl-6 my-4">
+          <p className="font-display text-xl sm:text-2xl text-chalk font-medium uppercase tracking-wide border-l-4 border-brass pl-6 my-4">
             {page.description}
           </p>
 

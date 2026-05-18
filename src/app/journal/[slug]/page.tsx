@@ -194,7 +194,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
         {/* Article Editorial Body */}
         <div className="font-sans text-[15px] sm:text-[16px] text-parchment font-light leading-relaxed flex flex-col gap-6 max-w-3xl mx-auto">
           
-          <p className="font-display text-xl sm:text-2xl text-chalk italic font-light border-l border-brass/50 pl-6 my-4 leading-relaxed">
+          <p className="font-display text-xl sm:text-2xl text-chalk font-medium uppercase tracking-wide border-l-4 border-brass pl-6 my-4 leading-relaxed">
             {article.intro}
           </p>
 

@@ -17,6 +17,9 @@ export default function ConfigurePage() {
     postcode: "",
     base_vehicle: "Mercedes Sprinter LWB",
     build_type: "Expedition",
+    exterior_color: "Indium Grey",
+    styling_package: "Storm Pack",
+    wheel_spec: "17\" Black Rhino Alloys + BFGoodrich KO2",
     budget_range: "£100k–£120k",
     target_completion: "6–9 Months",
     referral_source: "Instagram",
@@ -37,6 +40,25 @@ export default function ConfigurePage() {
     { name: "Stealth", desc: "High-spec minimal oak office layouts" },
     { name: "Overland", desc: "Falcon lift packs + active suspension focus" },
     { name: "Luxury Touring", desc: "All-electric induction Scandi hotel feel" },
+  ];
+
+  const colorOptions = [
+    { name: "Indium Grey", hex: "#4A4D4F", desc: "Premium dark grey metallic (High-end offroad style)" },
+    { name: "Obsidian Black", hex: "#1A1A1A", desc: "Deep gloss shadow utility look" },
+    { name: "Mojave Sand", hex: "#C5B39A", desc: "Desert overland beige tone" },
+    { name: "Sherwood Green", hex: "#2E3B30", desc: "Expedition forest matte green" },
+  ];
+
+  const stylingPackages = [
+    { name: "Storm Pack", desc: "Delta roof rack, 800m Lazer lightbar, Warn front winch, rear ladder" },
+    { name: "Stealth Pack", desc: "Flush roof-integrated solar, raw oak cabinetry, extra HGV acoustic wrap" },
+    { name: "Standard Pack", desc: "Refined luxury highway trim, minimal exterior profile, clean aesthetic" },
+  ];
+
+  const wheelSpecs = [
+    { name: "17\" Black Rhino Alloys + BFGoodrich KO2", desc: "Maximum offroad traction, aggressive trail sidewalls" },
+    { name: "18\" Delta Legacy Alloys + Cooper All-Terrain", desc: "Refined trail handling, reduced highway rolling noise" },
+    { name: "Standard OEM Steel Wheels", desc: "Factory specifications optimized for maximum highway range" },
   ];
 
   const budgets = [
@@ -131,6 +153,9 @@ export default function ConfigurePage() {
                 <span className="text-brass uppercase tracking-widest border-b border-pine/50 pb-2 mb-1 block">SUMMARY OF PARAMETERS</span>
                 <div className="flex justify-between"><span>CHASSIS:</span><span className="text-chalk">{formData.base_vehicle}</span></div>
                 <div className="flex justify-between"><span>COMMISSION TIER:</span><span className="text-chalk">{formData.build_type}</span></div>
+                <div className="flex justify-between"><span>EXTERIOR COLOR:</span><span className="text-chalk">{formData.exterior_color}</span></div>
+                <div className="flex justify-between"><span>STYLING PACK:</span><span className="text-chalk">{formData.styling_package}</span></div>
+                <div className="flex justify-between"><span>WHEELS & TIRES:</span><span className="text-chalk">{formData.wheel_spec}</span></div>
                 <div className="flex justify-between"><span>BUDGET BRACKET:</span><span className="text-chalk">{formData.budget_range}</span></div>
                 <div className="flex justify-between"><span>ALLOCATION FRAME:</span><span className="text-chalk">{formData.target_completion}</span></div>
               </div>
@@ -181,10 +206,85 @@ export default function ConfigurePage() {
                     </div>
                   </div>
 
-                  {/* Budget Allocation Selection */}
-                  <div className="flex flex-col gap-2">
+                  {/* Wildworx Paint Color Options */}
+                  <div className="flex flex-col gap-3 border-t border-pine/30 pt-6 mt-2">
                     <label className="font-sans text-xs uppercase tracking-widest text-chalk font-medium">
-                      03. Anticipated Design Budget Bracket
+                      03. Select Base Exterior Colorway
+                    </label>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      {colorOptions.map((color) => (
+                        <div
+                          key={color.name}
+                          onClick={() => setFormData({ ...formData, exterior_color: color.name })}
+                          className={`p-4 border cursor-pointer transition-all flex items-center gap-4 plywood-edge ${
+                            formData.exterior_color === color.name
+                              ? "bg-pine/50 border-brass"
+                              : "bg-obsidian border-sage/30 hover:border-brass/50"
+                          }`}
+                        >
+                          <span
+                            className="w-6 h-6 rounded-full border border-sage/30 flex-shrink-0"
+                            style={{ backgroundColor: color.hex }}
+                          />
+                          <div className="flex flex-col">
+                            <span className="font-sans text-xs font-semibold text-chalk">{color.name}</span>
+                            <span className="font-sans text-[11px] text-mist font-light mt-0.5 leading-tight">{color.desc}</span>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Off-Road Equipment Packages */}
+                  <div className="flex flex-col gap-3 border-t border-pine/30 pt-6">
+                    <label className="font-sans text-xs uppercase tracking-widest text-chalk font-medium">
+                      04. Select Styling & Exterior Equipment Package
+                    </label>
+                    <div className="flex flex-col gap-3">
+                      {stylingPackages.map((pack) => (
+                        <div
+                          key={pack.name}
+                          onClick={() => setFormData({ ...formData, styling_package: pack.name })}
+                          className={`p-4 border cursor-pointer transition-all flex flex-col gap-1 plywood-edge ${
+                            formData.styling_package === pack.name
+                              ? "bg-pine/50 border-brass"
+                              : "bg-obsidian border-sage/30 hover:border-brass/50"
+                          }`}
+                        >
+                          <span className="font-sans text-xs font-semibold text-chalk">{pack.name}</span>
+                          <span className="font-sans text-[11px] text-mist font-light leading-relaxed">{pack.desc}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Wheel Spec Selection */}
+                  <div className="flex flex-col gap-3 border-t border-pine/30 pt-6">
+                    <label className="font-sans text-xs uppercase tracking-widest text-chalk font-medium">
+                      05. Select Wheel & Tire Specifications
+                    </label>
+                    <div className="flex flex-col gap-3">
+                      {wheelSpecs.map((w) => (
+                        <div
+                          key={w.name}
+                          onClick={() => setFormData({ ...formData, wheel_spec: w.name })}
+                          className={`p-4 border cursor-pointer transition-all flex flex-col gap-1 plywood-edge ${
+                            formData.wheel_spec === w.name
+                              ? "bg-pine/50 border-brass"
+                              : "bg-obsidian border-sage/30 hover:border-brass/50"
+                          }`}
+                        >
+                          <span className="font-sans text-xs font-semibold text-chalk">{w.name}</span>
+                          <span className="font-sans text-[11px] text-mist font-light leading-relaxed">{w.desc}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Budget Allocation Selection */}
+                  <div className="flex flex-col gap-2 border-t border-pine/30 pt-6">
+                    <label className="font-sans text-xs uppercase tracking-widest text-chalk font-medium">
+                      06. Anticipated Design Budget Bracket
                     </label>
                     <div className="flex flex-wrap gap-2.5">
                       {budgets.map((b) => (
@@ -205,9 +305,9 @@ export default function ConfigurePage() {
                   </div>
 
                   {/* Target Completion Allocation Selection */}
-                  <div className="flex flex-col gap-2">
+                  <div className="flex flex-col gap-2 border-t border-pine/30 pt-6">
                     <label className="font-sans text-xs uppercase tracking-widest text-chalk font-medium">
-                      04. Required Allocation Timeframe
+                      07. Required Allocation Timeframe
                     </label>
                     <div className="flex flex-wrap gap-2.5">
                       {completions.map((c) => (
@@ -231,7 +331,7 @@ export default function ConfigurePage() {
                   <button
                     type="button"
                     onClick={handleNext}
-                    className="w-full mt-4 py-4 bg-brass text-obsidian font-sans text-xs font-semibold uppercase tracking-[0.15em] transition-all hover:bg-chalk inline-flex items-center justify-center gap-2 clickable"
+                    className="w-full mt-6 py-4 bg-brass text-obsidian font-sans text-xs font-semibold uppercase tracking-[0.15em] transition-all hover:bg-chalk inline-flex items-center justify-center gap-2 clickable"
                   >
                     CONTINUE TO CONTACT DETAILS
                     <ChevronRight size={14} />
